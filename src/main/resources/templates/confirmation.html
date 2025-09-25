@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Confirmation</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+<h2>Registration Confirmation</h2>
+<p><b>Name:</b> <span th:text="${student.name}"></span></p>
+<p><b>Email:</b> <span th:text="${student.email}"></span></p>
+<p><b>Course:</b> <span th:text="${student.course}"></span></p>
+<p><b>Level:</b> <span th:text="${student.level}"></span></p>
+
+<a th:href="@{/register}">Back to Form</a>
+</body>
+</html>

@@ -1,0 +1,1 @@
+INDEX VERSION 1.134+C:\Users\user\Downloads\registration_project\.metadata\.plugins\org.eclipse.jdt.core
